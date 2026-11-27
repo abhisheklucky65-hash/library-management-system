@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Env - never commit secrets
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+
+# Build output
+dist/
+build/
+frontend/dist/
+
+# Uploads (keep folder, ignore files)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Logs / OS
+*.log
+.DS_Store
